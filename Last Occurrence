@@ -1,0 +1,30 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+int n;
+int sz;
+cin>>n>>sz;
+vector<int>v;
+for(int i=0;i<n;i++){
+    int arr;
+    cin>>arr;
+    v.push_back(arr);
+}
+int lastind=-1;
+for(int i=0;i<n;i++){
+    if(v[i]==(sz)){
+       lastind=i+1; 
+        
+        
+    }
+}
+
+cout<<lastind<<"\n";
+return 0;
+cout<<"-1";
+
+
+
+    return 0;
+
+}
